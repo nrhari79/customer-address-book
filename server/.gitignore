@@ -1,0 +1,6 @@
+node_modules/
+dist/
+data/contacts.json
+uploads/*
+!uploads/.gitkeep
+.env
