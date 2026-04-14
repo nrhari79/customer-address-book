@@ -69,7 +69,7 @@ const ContactCard: React.FC<ContactCardProps> = ({ contact, onEdit, onDelete, on
           )}
           <div className="detail-row">
             <MapPin size={13} />
-            <span className="truncate">{contact.address}</span>
+            <span className="truncate">{contact.address}{contact.city ? `, ${contact.city}` : ''}</span>
           </div>
           {contact.gstNumber && (
             <div className="detail-row">
