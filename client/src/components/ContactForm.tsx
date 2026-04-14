@@ -15,7 +15,7 @@ interface ContactFormProps {
 }
 
 const INITIAL_FORM: ContactFormData = {
-  companyName: '', contactName: '', address: '', mobileNumber: '',
+  companyName: '', contactName: '', address: '', city: '', mobileNumber: '',
   alternateNumber: '', email: '', gstNumber: '', gstType: '', latitude: '', longitude: '', tags: '',
 };
 
@@ -32,6 +32,7 @@ const ContactForm: React.FC<ContactFormProps> = ({ contact, onSuccess, onCancel 
         companyName: contact.companyName,
         contactName: contact.contactName,
         address: contact.address,
+        city: contact.city || '',
         mobileNumber: contact.mobileNumber,
         alternateNumber: contact.alternateNumber || '',
         email: contact.email || '',
@@ -131,6 +132,14 @@ const ContactForm: React.FC<ContactFormProps> = ({ contact, onSuccess, onCancel 
                 <textarea name="address" value={form.address} onChange={handleChange}
                   placeholder="No.12, Anna Salai, Trichy - 620001" className={inputClass}
                   rows={3} style={{ resize: 'none' }} required />
+              </div>
+              <div>
+                <label className={labelClass}>City</label>
+                <div style={{ position: 'relative' }}>
+                  <MapPin size={14} style={{ position: 'absolute', left: '14px', top: '50%', transform: 'translateY(-50%)', color: '#94a3b8' }} />
+                  <input name="city" value={form.city} onChange={handleChange}
+                    placeholder="Chennai" className={inputClass} style={{ paddingLeft: '36px' }} />
+                </div>
               </div>
               <div>
                 <label className={labelClass}>Tags</label>

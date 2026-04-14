@@ -86,6 +86,15 @@ const ContactDetail: React.FC<ContactDetailProps> = ({ contact, onClose, onEdit 
                   <span className="detail-value">{contact.address}</span>
                 </div>
               </div>
+              {contact.city && (
+                <div className="detail-item">
+                  <MapPin size={16} className="detail-icon" />
+                  <div>
+                    <span className="detail-label">City</span>
+                    <span className="detail-value">{contact.city}</span>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
 

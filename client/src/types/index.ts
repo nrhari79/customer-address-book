@@ -3,6 +3,7 @@ export interface Contact {
   companyName: string;
   contactName: string;
   address: string;
+  city?: string;
   mobileNumber: string;
   alternateNumber?: string;
   email?: string;
@@ -20,6 +21,7 @@ export interface ContactFormData {
   companyName: string;
   contactName: string;
   address: string;
+  city: string;
   mobileNumber: string;
   alternateNumber: string;
   email: string;
